@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emmy (@emmy.baby)</title>
+  <meta name="description" content="Personal landing page for Emmy (@emmy.baby on Bluesky).">
+  <meta property="og:title" content="Emmy (@emmy.baby)">
+  <meta property="og:description" content="Personal landing page for Emmy (@emmy.baby on Bluesky).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://emmy.baby/">
+  <meta property="og:image" content="https://emmy.baby/emmy.jpg">
+  <link rel="canonical" href="https://emmy.baby/">
+  <link rel="me" href="https://bsky.app/profile/emmy.baby">
+  <link rel="me" href="https://www.instagram.com/_em_bee_/">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦋</text></svg>">
+  <style>
+    :root {
+      --bg: #fbf8f3;
+      --paper: #fffdf9;
+      --ink: #24201c;
+      --muted: #655d53;
+      --border: #e7dfd3;
+      --forest: #274c3b;
+      --forest-hover: #1e3c2e;
+      --copper: #b95328;
+      --shadow: 0 10px 30px -18px rgba(36, 32, 28, 0.25);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #131815;
+        --paper: #1b221e;
+        --ink: #f2ece2;
+        --muted: #a8a095;
+        --border: #2c3730;
+        --forest: #3b6e56;
+        --forest-hover: #478367;
+        --copper: #e0835a;
+        --shadow: 0 14px 36px -18px rgba(0, 0, 0, 0.65);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 1.5rem;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      width: 100%;
+      max-width: 36rem;
+      padding: 2rem;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 1.25rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+      text-align: center;
+    }
+
+    .photo {
+      width: 9.5rem;
+      height: 11.5rem;
+      flex-shrink: 0;
+      border-radius: 1rem;
+      object-fit: cover;
+      object-position: 50% 18%;
+      border: 1px solid var(--border);
+      background: var(--border);
+    }
+
+    .content {
+      min-width: 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+      font-size: clamp(1.75rem, 4vw, 2.1rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+    }
+
+    .handle {
+      margin: 0.25rem 0 0;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--copper);
+    }
+
+    .bio {
+      margin: 0.9rem 0 1.35rem;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 1rem;
+      border-radius: 0.7rem;
+      font-family: inherit;
+      font-size: 0.925rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn:focus-visible {
+      outline: 2px solid var(--copper);
+      outline-offset: 2px;
+    }
+
+    .btn-bsky {
+      background: var(--forest);
+      color: #fffdf9;
+    }
+
+    .btn-bsky:hover {
+      background: var(--forest-hover);
+    }
+
+    .btn-ghost {
+      color: var(--ink);
+      border: 1px solid var(--border);
+      background: transparent;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--muted);
+    }
+
+    .icon {
+      width: 1.05rem;
+      height: 1.05rem;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 560px) {
+      main {
+        flex-direction: row;
+        align-items: center;
+        text-align: left;
+        padding: 2.25rem;
+        gap: 2rem;
+      }
+
+      .links {
+        justify-content: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="photo" src="emmy.jpg" alt="Portrait of Emmy" width="800" height="1422">
+
+    <div class="content">
+      <h1>Hi, I’m Emmy</h1>
+      <p class="handle">@emmy.baby</p>
+      <p class="bio">Software engineer and mom in Toronto, into sewing &amp; gay shit. Mostly here to link back to my Bluesky and the other places you can find me.</p>
+
+      <div class="links">
+        <a class="btn btn-bsky" href="https://bsky.app/profile/emmy.baby" rel="me">
+          <svg class="icon" viewBox="0 0 600 530" fill="currentColor" aria-hidden="true">
+            <path d="M135.72 44.03C202.216 93.951 273.74 195.17 300 249.49c26.262-54.316 97.782-155.54 164.28-205.46C512.26 8.009 590-19.862 590 68.825c0 17.712-10.155 148.79-16.111 170.07-20.703 73.984-96.144 92.854-163.25 81.433 117.3 19.964 147.14 86.092 82.697 152.22-122.39 125.59-175.91-31.511-189.63-71.766-2.514-7.3797-3.6904-10.832-3.7077-7.8964-0.0174-2.9357-1.1937 0.51669-3.7077 7.8964-13.714 40.255-67.233 197.36-189.63 71.766-64.444-66.128-34.605-132.26 82.697-152.22-67.108 11.421-142.55-7.4491-163.25-81.433-5.9562-21.282-16.111-152.36-16.111-170.07 0-88.687 77.742-60.816 125.72-24.795z"/>
+          </svg>
+          <span>Bluesky</span>
+        </a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/_em_bee_/" rel="me" aria-label="Instagram: _em_bee_" title="Instagram (@_em_bee_)">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+          <span>_em_bee_</span>
+        </a>
+        <button type="button" class="btn btn-ghost" data-copy=".emmy.baby" aria-label="Copy Discord username .emmy.baby" title="Click to copy Discord username (.emmy.baby)">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+          </svg>
+          <span class="copy-label">.emmy.baby</span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    document.querySelectorAll('[data-copy]').forEach((btn) => {
+      const label = btn.querySelector('.copy-label');
+      const original = label.textContent;
+      let timer;
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(btn.dataset.copy);
+          label.textContent = 'Copied!';
+          clearTimeout(timer);
+          timer = setTimeout(() => { label.textContent = original; }, 1600);
+        } catch {
+          window.prompt('Discord username:', btn.dataset.copy);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
